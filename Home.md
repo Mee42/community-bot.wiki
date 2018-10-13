@@ -7,4 +7,4 @@ Code contributions can be made in two ways - Java code and Pseudo code
 
 You first need to setup git, you can find instructions here
 
-For java code, follow these guidelines:
+For java code, follow the guidelines [here](https://github.com/Mee42/community-bot/wiki/Java)
