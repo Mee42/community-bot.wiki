@@ -5,6 +5,6 @@ Contributing is very easy - setup git, make some edits, and make a pull request.
 
 Code contributions can be made in two ways - Java code and Pseudo code
 
-You first need to setup git, you can find instructions here
+You first need to setup git, you can find instructions [here](https://github.com/Mee42/community-bot/wiki/Git)
 
 For java code, follow the guidelines [here](https://github.com/Mee42/community-bot/wiki/Java)
