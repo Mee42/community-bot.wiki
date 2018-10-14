@@ -1,7 +1,7 @@
 ## Pseudo-Code
 pseudo-Code is a way of writting code without correct sintax. A basic knowledge of programming is required (if else statement flow, variables) but most people should be able to figure it out even with no prior experience.
 
-To write Pseudo-code, follow the same git instructions you would for writing actually code, but make a few changes:
+To write Pseudo-code, follow the same [git instructions](https://github.com/Mee42/Community-bot/wiki/git) you would for writing actually code, but make a few changes:
 
 1. Don't actually write code
 Instead of writing code, write Pesudo-Code in src/main/java/com/carson/pseudo/newFile.txt. Make your own file
